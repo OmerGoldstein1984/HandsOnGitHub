@@ -1,0 +1,10 @@
+GitHub is a website where developers keep their code.  
+It helps you:
+- save your work online
+- track every change you make
+- work with other people on the same project
+- go back to older versions if something breaks
+
+You create a "repository" (repo) that acts like a folder with your code.  
+Every time you change something, Git tracks it.  
+GitHub stores all versions and makes teamwork simple.

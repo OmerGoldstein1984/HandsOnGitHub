@@ -1,0 +1,5 @@
+GitHub is a platform that lets developers store, share, and manage code.  
+It uses Git version control so you can track changes, collaborate with others,  
+and roll back to older versions of your project anytime.  
+Repositories contain your code, issues track tasks, and pull requests let teams review changes.  
+GitHub makes software development organized, safe, and easy to manage.
